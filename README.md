@@ -12,7 +12,7 @@ This is a single riser:
 
 ## Print
 
-Import [`src/riser.stl`](./src/riser.stl) into your slicer and make four copies total.
+Import [`dist/riser.stl`](./dist/riser.stl) into your slicer and make four copies total.
 
 ## Edit
 
