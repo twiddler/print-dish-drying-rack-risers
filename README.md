@@ -10,6 +10,8 @@ This is a single riser:
 
 <img src="./images/riser-preview.png" width="260" alt="3D render of a single riser showing the curved press-fit groove">
 
+Also available on [Printables.com](https://www.printables.com/model/1968827-dish-drying-rack-risers).
+
 ## Print
 
 Import [`dist/riser.stl`](./dist/riser.stl) into your slicer and make four copies total.
