@@ -1,6 +1,6 @@
 # Dish drying rack risers
 
-These press-fit risers raise a dish drying rack from Home Creation (Aldi Süd) by **9 mm** and stay on when you lift it. Improves water drainage.
+These press-fit risers raise a dish drying rack from Home Creation (Aldi Süd) by 9 mm and stay on when you lift it. Improves water drainage.
 
 This is the rack:
 
